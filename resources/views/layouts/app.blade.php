@@ -12,7 +12,7 @@
   <nav class="bg-blue-600 text-white shadow-lg">
     <div class="container mx-auto px-4">
       <div class="flex justify-between items-center py-4">
-        <a href="{{ url('/') }}" class="text-2xl font-bold">🏨 Pipins Hotel</a>
+        <a href="{{ url('/') }}" class="text-2xl font-bold">🏨 Telu Hotel</a>
         <div class="space-x-4">
           <a href="{{ url('/') }}" class="hover:text-blue-200">Dashboard</a>
           <a href="{{ route('room-types.index') }}" class="hover:text-blue-200">Tipe Kamar</a>
@@ -46,7 +46,7 @@
 
   <footer class="fixed bottom-0 w-full bg-gray-800 text-white py-4 mt-8">
     <div class="container mx-auto px-4 text-center">
-      &copy; 2024 Pipins Hotel Management System
+      &copy; 2024 Telu Hotel Management System
     </div>
   </footer>
 </body>

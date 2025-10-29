@@ -3,7 +3,7 @@
 @section('content')
   <div class="mb-8">
     <h1 class="text-3xl font-bold text-gray-800">Dashboard</h1>
-    <p class="text-gray-600">Selamat datang di sistem manajemen Pipins Hotel</p>
+    <p class="text-gray-600">Selamat datang di sistem manajemen Telu Hotel</p>
   </div>
 
   <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
